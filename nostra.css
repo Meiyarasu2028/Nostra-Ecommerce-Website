@@ -51,6 +51,7 @@ body {
     padding: 10px;
     display: inline-block;
     border-radius: 10px;
+   
 }
 
 .categories:hover {
@@ -150,8 +151,7 @@ body {
 }
 
 .side-navbar {
-    background-color: #3a294f;
-    color: white;
+    background-color: rgb(239, 235, 235);
     position: fixed;
     width: 50%;
     height: 100%;
@@ -180,7 +180,7 @@ body {
 
 .side-navbar .side-navbar-link a {
 
-    color: white;
+    color: black;
     text-decoration: none;
 }
 
