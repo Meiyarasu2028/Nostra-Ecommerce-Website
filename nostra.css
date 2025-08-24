@@ -51,6 +51,7 @@ body {
     padding: 10px;
     display: inline-block;
     border-radius: 10px;
+    cursor: pointer;
    
 }
 
@@ -478,10 +479,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
 }
-
-
 
 .mensheader-content {
     position: absolute;
@@ -508,10 +506,7 @@ body {
     margin-top: 5%;
     text-align: center;
     margin-bottom: 20px;
-
 }
-
-.mens_collections_box {}
 
 .mens_collections_box img {
     width: 200px;
@@ -520,15 +515,133 @@ body {
     padding: 10px;
     border-radius: 10px;
     margin-top: 10px;
-
-
 }
 
 .mens_collections div img:hover {
     box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
 }
 
+/* Shoes Section */
 
+.shoes__header__container{
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    
+}
+
+.shoes__header__img img{
+    filter: drop-shadow(10px 10px 10px  rgba(243, 243, 242, 0.5));
+}
+
+.shoes__header__content{
+    color: white;
+    margin-top: 20%;
+    
+}
+
+.shoes__header__content h2{
+    font-size: 3rem;
+}
+
+.shoes__header__content button{
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.shoes__box{
+    display: flex;
+    gap: 10px;
+    margin: 10px;  
+}
+
+.shoes__box1{
+    margin-top: 20px;
+    position: relative;
+}
+
+.shoes__box1 img{
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid white;
+    padding: 10px; 
+    border-radius: 20px; 
+    cursor: pointer;  
+}
+.shoes__overlay{
+    background-color: rgba(255, 255, 255,0.4);
+    position: absolute;
+    width: 150px;
+    height: 200px;
+    top: 0;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    display: none;
+    padding-top: 100%;
+    border-radius: 20px; 
+    cursor: pointer;
+}
+
+.shoes__box1:hover .shoes__overlay{
+     display: block;
+}
+
+/* shoes brand section */
+
+.brands__container{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.brands__logo img{
+    color: white;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* shoes New Arrivals */
+
+.shoes__new__arraivals__head{
+    color: rgb(243, 223, 126);
+    text-align: center;
+}
+
+.shoes__new__arraivals{
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.shoes__new__arraivals__img{
+    padding: 20px;
+}
+
+.shoes__new__arraivals__img img{
+    width: 200px;
+    height: 150px;
+    border: 1.5px solid white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.shoes__new__arraivals__img img:hover{
+    background-color: rgba(255, 255, 255,0.5);
+}
 
 
 

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- My Css -->
+
+    <link rel="stylesheet" href="./nostra.css">
+
+    <!-- Google Fonts -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- navbar -->
+
+    <nav class="navbar">
+
+        <h1>Nostra</h1>
+
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="./index.html">Home</a></p>
+            <p class="navbar-link"><a href="./mens.html">Collections</a></p>
+            <p class="navbar-link"><a href="./contact.html">Contact</a></p>
+        </div>
+
+        <!-- togle icon -->
+
+        <div class="togle-menu" onclick="shownavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+
+    <!-- Side navbar -->
+
+    <div class="side-navbar">
+
+        <div>
+            <P class="xmark" onclick="closenavbar()"><i class="fa-solid fa-xmark"></i></P>
+        </div>
+
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="./index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="./mens.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="./contact.html">Contact</a></p>
+        </div>
+
+    </div>
+
+    <div class="header-menu" style="background-color: white;">
+
+        <!-- categories -->
+
+        <div class="categories">
+            <p title="Click to Open"><i class="fa-solid fa-icons"></i> Categories </p>
+        </div>
+        <p>
+            <a href="./mens.html"><i class="fa-solid fa-shirt"></i><br></a>
+            <small>Fasnio..</small>
+        </p>
+        <p>
+            <i class="fa-solid fa-bag-shopping"></i><br>
+            <small>Bags</small>
+        </p>
+        <p>
+            <a href="./shoes.html"><i class="fa-solid fa-shoe-prints"></i><br></a>
+            <small>Shose</small>
+        </p>
+    </div>
+
+
+
+  <!-- categories section -->
+
+   <div class="categories__container">
+  <div class="categories__section">
+      <div class="categories__xmark">
+          <i class="fa-solid fa-circle-xmark"></i>
+      </div>
+      <p><a href="./mens.html"><i class="fa-solid fa-shirt"></i> Mens</a></p>
+      <p><a href="#"><i class="fa-solid fa-bottle-droplet"></i> Perfumes</a></p>
+      <p><a href="#"><i class="fa-solid fa-clock"></i> Watches</a></p>
+      <p><a href="./shoes.html"><i class="fa-solid fa-shoe-prints"></i> Shoes</a></p>
+      <p><a href="#"><i class="fa-solid fa-laptop-code"></i> Laptops</a></p>
+      <p><a href="#"><i class="fa-solid fa-mobile"></i> Mobiles</a></p>
+      <p><a href="#"><i class="fa-solid fa-bag-shopping"></i> Bags</a></p>
+      <p><a href="#"><i class="fa-solid fa-glasses"></i> Glasses</a></p>
+  </div>
+</div>
+
+   
+
+    <!-- header -->
+
+    <div class="shoes__header__container">
+
+        <div class="shoes__header__img">
+            <img src="./shoesimg/shoes__10_-removebg-preview.png" alt="header shoes">
+        </div>
+
+        <div class="shoes__header__content">
+            <p>DO IT NOWRUN ON AIR</p>
+            <h2>RUNNING SHOES</h2>
+            <button>Buy Now</button>
+
+            <div class="shoes__box">
+                <div class="shoes__box1">
+                    <img src="./shoesimg/shoes (8).jpg" alt="">
+
+                    <div class="shoes__overlay">Buy Now</div>
+                </div>
+
+                <div class="shoes__box1">
+                    <img src="./shoesimg/shoes (9).jpg" alt="">
+
+                    <div class="shoes__overlay">Buy Now</div>
+                </div>
+
+                <div class="shoes__box1">
+                    <img src="./shoesimg/shoes (21).jpg" alt="">
+
+                    <div class="shoes__overlay">Buy Now</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="brands__container">
+
+        <div class="brands__logo">
+            <img src="./shoesimg/brands 1 (1).jpg" alt="brand" style="color: white;">
+        </div>
+
+        <div class="brands__logo">
+            <img src="./shoesimg/brands 1 (2).jpg" alt="brand" style="color: white;">
+        </div>
+
+        <div class="brands__logo">
+            <img src="./shoesimg/brands 1 (2).png" alt="brand" style="color: white;">
+        </div>
+
+        <div class="brands__logo">
+            <img src="./shoesimg/brands 1 (6).png" alt="brand" style="color: white;">
+        </div>
+
+    </div>
+
+    <!-- new arraivels -->
+
+    <div class="shoes__new__arraivals__head">
+        <h2>New Arraivals</h2>
+    </div>
+
+    <div class="shoes__new__arraivals">
+
+        <div class="shoes__new__arraivals__container"></div>
+
+        <div class="shoes__new__arraivals__img">
+            <img src="./shoesimg/shoes__15_-removebg-preview.png" alt="">
+        </div>
+
+        <div class="shoes__new__arraivals__img">
+            <img src="./shoesimg/shoes__2_-removebg-preview.png" alt="">
+        </div>
+
+        <div class="shoes__new__arraivals__img">
+            <img src="./shoesimg/shoes__9_-removebg-preview.png" alt="">
+        </div>
+
+        <div class="shoes__new__arraivals__img">
+            <img src="./shoesimg/shoes__14_-removebg-preview.png" alt="">
+        </div>
+
+    </div>
+
+
+<script src="./nostra.js"></script>
+</body>
+
+</html>
